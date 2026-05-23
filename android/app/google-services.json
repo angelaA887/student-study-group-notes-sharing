@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "539017928998",
+    "project_id": "studyshare-502b1",
+    "storage_bucket": "studyshare-502b1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:539017928998:android:43569e42a6eaa3e0eae1e7",
+        "android_client_info": {
+          "package_name": "com.example.student_study_group_and_notes_sharing"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNpPb5EBUcYuTLJtCUubfDAdNW52Lp0fQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
